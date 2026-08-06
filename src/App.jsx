@@ -12,6 +12,7 @@ import {
 export default function App() {
   const [name, setName] = useState('')
   const [company, setCompany] = useState('')
+  const [searchText, setSearchText] = useState('')
   const [people, setPeople] = useState([])
   const [selectedPerson, setSelectedPerson] = useState(null)
   const [memories, setMemories] = useState([])
